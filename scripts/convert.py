@@ -22,6 +22,7 @@ BiomeSize: 0
 BiomeRarity: 100
 BiomeMapColor: 0x7FB238
 BiomeHeight: 0.1
+IsleInBiomes:
 BiomeVolatility: 0.1
 SmoothRadius: 2
 Volatility1: 1.0
