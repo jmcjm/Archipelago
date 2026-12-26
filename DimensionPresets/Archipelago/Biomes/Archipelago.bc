@@ -1,0 +1,24 @@
+ConfigVersion: 3
+BiomeSize: 0
+BiomeRarity: 100
+BiomeMapColor: 0x7FB238
+BiomeHeight: 0.1
+BiomeVolatility: 0.1
+SmoothRadius: 2
+Volatility1: 1.0
+Volatility2: 1.0
+VolatilityWeight1: 0.0
+VolatilityWeight2: 1.2
+DisableBiomeHeight: true
+CustomHeightControl: -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0, -2048.0
+StoneBlock: minecraft:air
+SurfaceBlock: minecraft:air
+GroundBlock: minecraft:air
+ReplacedBlocks: None
+UseWorldWaterLevel: true
+BiomeTemperature: 0.8
+BiomeWetness: 0.4
+StrongholdsEnabled: false
+MineshaftType: disabled
+BiomeType: OVERWORLD
+CustomStructure(island_large,1.5,island_medium,1.0,island_small,0.75,island_tiny,4.0,fragment,40.0)

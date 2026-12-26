@@ -1,0 +1,12 @@
+Version: 1
+MajorVersion: 0
+MinorVersion: 1
+DisplayName: "Archipelago World"
+Description: "Floating islands above the void"
+
+Overworld:
+  PresetFolderName: "Archipelago"
+
+Settings:
+  GenerateStructures: true
+  BonusChest: false
